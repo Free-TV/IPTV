@@ -16,3 +16,4 @@
 | 12  | Turkmeneli TV       | [>](https://137840.global.ssl.fastly.net/edge/live_6b7c6e205afb11ebb010f5a331abaf98/playlist.m3u8) | <img height="20" src="https://i.imgur.com/iUhhg4B.png"/> | TurkmeneliTV.iq |
 | 13  | Zagros TV       | [>](https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8) | <img height="20" src="https://i.imgur.com/UjIuIQX.png"/> | ZagrosTV.iq |
 | 14  | Alabbassia TV | [>](https://stream.alabbassia.com/live/alabbassia/index.m3u8) | <img height="20" src="https://i.imgur.com/BPyrjO5.png"/> | AlabbassiaTV.iq |
+| 15  | Alawla TV | [>](https://live.alawla.tv/hls/stream.m3u8) | <img height="20" src="https://alawla.tv/logo.png"/> | AlawlaTV.iq |
