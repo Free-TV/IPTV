@@ -49,3 +49,7 @@
 |11   | America TeVe   | [>](https://live.gideo.video/americateve2/master.m3u8) | <img height="20" src="https://pbs.twimg.com/profile_images/2067373416173260801/9cUCY5wX_200x200.jpg"/> | AmericaTeVe.us |
 |12   | Botflix TV     | [>](https://hls.botflix.tv/tv/index.m3u8) | <img height="20" src="https://i.imgur.com/JBEM8lP.png"/> | |
 |13   | Botflix Radioo | [>](https://hls.botflix.tv/radioo/index.m3u8) | <img height="20" src="https://i.imgur.com/JBEM8lP.png"/> | |
+|14   | VH010          | [>](https://hls.botflix.tv/vh010/index.m3u8) | <img height="20" src="https://i.imgur.com/JBEM8lP.png"/> | |
+|15   | Pleasant Programming | [>](https://hls.botflix.tv/pleasant-programming/index.m3u8) | <img height="20" src="https://i.imgur.com/JBEM8lP.png"/> | |
+|16   | Botflix Kids   | [>](https://hls.botflix.tv/kids/index.m3u8) | <img height="20" src="https://i.imgur.com/JBEM8lP.png"/> | |
+|17   | Botflix News Network | [>](https://hls.botflix.tv/bnn/index.m3u8) | <img height="20" src="https://i.imgur.com/JBEM8lP.png"/> | |
