@@ -16,6 +16,7 @@ Either free locally (over the air):
 [<img src="https://hatscripts.github.io/circle-flags/flags/hk.svg" width="24">](lists/hong_kong.md)
 [<img src="https://hatscripts.github.io/circle-flags/flags/mo.svg" width="24">](lists/macau.md)
 [<img src="https://hatscripts.github.io/circle-flags/flags/tw.svg" width="24">](lists/taiwan.md)
+[<img src="https://hatscripts.github.io/circle-flags/flags/vn.svg" width="24">](lists/vietnam.md)
 [<img src="https://hatscripts.github.io/circle-flags/flags/kp.svg" width="24">](lists/north_korea.md)
 [<img src="https://hatscripts.github.io/circle-flags/flags/kr.svg" width="24">](lists/korea.md)
 [<img src="https://hatscripts.github.io/circle-flags/flags/mn.svg" width="24">](lists/mongolia.md)
