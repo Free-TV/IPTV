@@ -76,4 +76,4 @@ https://en.wikipedia.org/wiki/Television_in_Spain#Digital_terrestrial_television
 
 | # | Channel | Link | Logo | EPG id |
 |:--:|:---:|:---:|:---:|:---:|
-| - | OcioNews TV | [>](https://stream.ocionews.com/ocionews/index.m3u8) | <img height="20" src="https://tv.ocionews.com/core/modules/ocionews-tv-platform/assets/channel-logos-cwv/OcioNews-TV-150i.webp?v=20261022"/> | - |
+|   | OcioNews TV | [>](https://stream.ocionews.com/ocionews/index.m3u8) | <img height="20" src="https://tv.ocionews.com/core/modules/ocionews-tv-platform/assets/channel-logos-cwv/OcioNews-TV-150i.webp?v=20261022"/> |   |
