@@ -4,7 +4,7 @@
 
 | #   | Channel        | Link  | Logo | EPG id |
 |:---:|:--------------:|:-----:|:----:|:------:|
-| 1   | MNB HD         | [>](https://cdn4.skygo.mn/live/disk1/MNB/HLSv3-FTA/MNB.m3u8) | | MNB.mn |
+| 1   | MNB HD         | [>](https://cdn4.skygo.mn/live/disk1/MNB/HLSv3-FTA/MNB.m3u8) | <img height="20" src="https://i.imgur.com/9YVp1SF.png"/> | MNB.mn |
 | 2   | MNB Монголын Мэдээ | [>](https://cdn4.skygo.mn/live/disk1/MNB2/HLSv3-FTA/MNB2.m3u8) | | MNBMongoliinMedee.mn |
 | 3   | MNB Sport      | [>](https://live.mnb.mn/hls/mnb_sport.stream.m3u8) | | MNBSport.mn |
 | 4   | MNB International | [>](https://cdn4.skygo.mn/live/disk1/MNB_World/HLSv3-FTA/MNB_World.m3u8) | | MNBWorld.mn |
@@ -44,6 +44,8 @@
 | 38  | Cinema         | [>](https://cdn4.skygo.mn/live/disk1/CinemaTV/HLSv3-FTA/CinemaTV.m3u8) | | Cinema.mn |
 | 39  | Mongolian Plus1 | [>](https://cdn4.skygo.mn/live/disk1/VolumePlus/HLSv3-FTA/VolumePlus.m3u8) | | Volplus.mn |
 | 40  | Mongolia Music | [>](https://cdn4.skygo.mn/live/disk1/Khugjim/HLSv3-FTA/Khugjim.m3u8) | | |
+| 41  | MoniChat Global | [>](https://cdn4.skygo.mn/live/disk1/CNBC/HLSv3-FTA/CNBC.m3u8) | | |
+| 42  | Dream | [>](https://cdn4.skygo.mn/live/disk1/Dreambox/HLSv3-FTA/Dream.m3u8) | | DreamTV.mn |
 
 <h2>Invalid</h2>
 
