@@ -45,7 +45,7 @@
 | 39  | Mongolian Plus1 | [>](https://cdn4.skygo.mn/live/disk1/VolumePlus/HLSv3-FTA/VolumePlus.m3u8) | | Volplus.mn |
 | 40  | Mongolia Music | [>](https://cdn4.skygo.mn/live/disk1/Khugjim/HLSv3-FTA/Khugjim.m3u8) | | |
 | 41  | MoniChat Global | [>](https://cdn4.skygo.mn/live/disk1/CNBC/HLSv3-FTA/CNBC.m3u8) | | |
-| 42  | Dream | [>](https://cdn4.skygo.mn/live/disk1/Dreambox/HLSv3-FTA/Dream.m3u8) | | DreamTV.mn |
+| 42  | Dream | [>](https://cdn4.skygo.mn/live/disk1/Dreambox/HLSv3-FTA/Dreambox.m3u8) | | DreamTV.mn |
 
 <h2>Invalid</h2>
 
