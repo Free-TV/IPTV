@@ -49,3 +49,4 @@
 |11   | America TeVe   | [>](https://live.gideo.video/americateve2/master.m3u8) | <img height="20" src="https://pbs.twimg.com/profile_images/2067373416173260801/9cUCY5wX_200x200.jpg"/> | AmericaTeVe.us |
 |12   | Botflix TV     | [>](https://hls.botflix.tv/tv/index.m3u8) | <img height="20" src="https://i.imgur.com/JBEM8lP.png"/> | |
 |13   | Botflix Radioo | [>](https://hls.botflix.tv/radioo/index.m3u8) | <img height="20" src="https://i.imgur.com/JBEM8lP.png"/> | |
+|14   | Riah TV        | [>](https://tv.riahstudio.com/live.m3u8) | <img height="20" src="https://riahstudio.github.io/riah-tv/logo-512.png"/> | RiahTV.us |
