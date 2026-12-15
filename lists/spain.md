@@ -72,3 +72,8 @@ https://en.wikipedia.org/wiki/Television_in_Spain#Digital_terrestrial_television
 | 20 |   La 2 (Catalunya)   |                                      [>](https://rtvelivestream.rtve.es/rtvesec/cat/la2_cat_main_dvr.m3u8)                                      |                                      <img height="20" src="https://i.imgur.com/DmuTwDw.png"/>                                      |            La2Catalunya.es            |
 | 21 |   La 2 (Canarias)    |                                                      [>](https://ztnr.rtve.es/ztnr/5468585.m3u8)                                                      |                                      <img height="20" src="https://i.imgur.com/DmuTwDw.png"/>                                      |            La2Canarias.es            |
 
+<h2>Internet</h2>
+
+| # | Channel | Link | Logo | EPG id |
+|:--:|:---:|:---:|:---:|:---:|
+|   | OcioNews TV | [>](https://stream.ocionews.com/ocionews/index.m3u8) | <img height="20" src="https://tv.ocionews.com/core/modules/ocionews-tv-platform/assets/channel-logos-cwv/OcioNews-TV-150i.webp?v=20261022"/> |   |
