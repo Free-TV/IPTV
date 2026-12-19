@@ -27,3 +27,5 @@ https://137840.global.ssl.fastly.net/edge/live_6b7c6e205afb11ebb010f5a331abaf98/
 https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Alabbassia TV" tvg-logo="https://i.imgur.com/BPyrjO5.png" tvg-id="AlabbassiaTV.iq" tvg-chno="14" tvg-country="IQ" group-title="Iraq",Alabbassia TV
 https://stream.alabbassia.com/live/alabbassia/index.m3u8
+#EXTINF:-1 tvg-name="Alawla TV" tvg-logo="https://alawla.tv/logo.png" tvg-id="AlawlaTV.iq" tvg-chno="15" tvg-country="IQ" group-title="Iraq",Alawla TV
+https://live.alawla.tv/hls/stream.m3u8
