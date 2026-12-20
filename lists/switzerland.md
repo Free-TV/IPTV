@@ -25,3 +25,4 @@
 | 1   | RSI La 1   | [>](http://190.2.155.162/RSI1/index.m3u8) | <img height="20" src="https://i.imgur.com/j8ogbli.png"/> | RSILa1.ch |
 | 2   | RSI La 2   | [>](http://190.2.155.162/RSI2/index.m3u8) | <img height="20" src="https://i.imgur.com/vm62h3t.png"/> | RSILa2.ch |
 | 3   | Teleticino | [>](https://vstream-cdn.ch/hls/teleticino_720p/index.m3u8) | <img height="20" src="https://i.imgur.com/zm2ruqz.png"/> | TeleTicino.ch |
+| 4   | Radio Ticino Channel | [>](https://radioticino.com/tv.m3u8) | <img height="20" src="https://i.imgur.com/aY715xZ.png"/> | RadioTicinoChannel.it |
