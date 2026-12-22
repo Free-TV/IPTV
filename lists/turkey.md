@@ -28,6 +28,7 @@ https://en.wikipedia.org/wiki/Television_in_Turkey
 
 | #   | Channel        | Link  | Logo | EPG id |
 |:---:|:--------------:|:-----:|:----:|:------:|
+| 0   | Radyo Güneş 94.8 FM Ⓢ | [>](https://hls.radyogunes.com/live-video/visual.m3u8) | <img height="20" src="https://i.imgur.com/PRttP7q_d.webp?maxwidth=760&fidelity=grand"/> | |
 | 0   | TMB TV | [x](https://www.tvkaista.net/stream-forwarder/get.php?x=TMBTV) | <img height="20" src="https://upload.wikimedia.org/wikipedia/az/c/c2/TMB_TV_loqosu.png"/> | TMB.tr |
 
 <h2>Invalid</h2>
