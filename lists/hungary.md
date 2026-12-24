@@ -8,9 +8,9 @@ https://en.wikipedia.org/wiki/List_of_television_stations_in_Hungary
 |:---:|:--------------:|:-----:|:----:|:-----:|
 | 1   | M1 Ⓖ           | [>](http://88.212.15.50/live/test_m_1_hungary_1200_atk/playlist.m3u8) | <img height="20" src="https://i.imgur.com/neddXUd.png" /> | M1.hu |
 | 2  | M2 / Petőfi TV Ⓖ | [>](http://88.212.15.50/live/m2_hun/index.m3u8) | <img height="20" src="https://i.imgur.com/CzaDhmA.png" /> | M2.hu |
-| 3  | Duna TV Ⓖ      | [>](http://88.212.15.50/live/duna_hun/playlist.m3u8) | <img height="20" src="https://i.imgur.com/b4RXacY.png" /> | DunaTV.hu |
+| 3  | Duna TV Ⓖ      | [>](http://88.212.15.50/live/duna_hun/index.m3u8) | <img height="20" src="https://i.imgur.com/b4RXacY.png" /> | DunaTV.hu |
 | 4   | M4 Sport Ⓖ     | [>](http://88.212.15.50/live/uatlmvixrr/index.m3u8) | <img height="20" src="https://nb1.hu/uploads/news/3/31023.jpg" /> | M4Sport.hu |
-| 5  | M5 Hungary Ⓖ   | [>](http://88.212.15.50/live/test_m_5_hungary_1200_atk/playlist.m3u8) | <img height="20" src="https://i.imgur.com/qLQz2V6.png" /> | M5.hu |
+| 5  | M5 Hungary Ⓖ   | [>](http://88.212.15.50/live/test_m_5_hun_atk_1200/playlist.m3u8) | <img height="20" src="https://i.imgur.com/qLQz2V6.png" /> | M5.hu |
 | 6   | Duna World / M4+ Sport | [>](http://88.212.15.50/live/duna_world_hun/index.m3u8) | <img height="20" src="https://i.imgur.com/DciAdFF.png" /> | DunaWorld.hu |
 
 <h2>Commercial</h2>
