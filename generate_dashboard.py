@@ -13,8 +13,8 @@ The page shows:
   - one row per list (country) with its current breakdown
   - every channel that is not currently `alive`, searchable and filterable by state
 
-"Currently" means: for each (list, channel), the most recent row in the history -
-older rows for the same channel are trend data, not part of today's snapshot.
+"Currently" means channels checked in the latest run. Earlier runs feed the
+trend, and a history whose latest run checked only some lists shows that scope.
 
 Usage:
     ./generate_dashboard.py                          # reads the default history path
@@ -64,9 +64,12 @@ def read_history(path):
 
 
 def latest_snapshot(rows):
-    """Return the most recent row for each (list, channel, url) tuple."""
+    """Return one row per (list, channel, url) from the most recent run."""
+    checked_at = max((row["checked_at"] for row in rows), default=None)
     latest = {}
     for row in rows:
+        if row["checked_at"] != checked_at:
+            continue
         key = (row["list"], row["channel"], row["url"])
         latest[key] = row
     return list(latest.values())
