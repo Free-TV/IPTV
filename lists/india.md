@@ -8,8 +8,8 @@ https://en.wikipedia.org/wiki/List_of_4K_channels_in_India
 | #   | Channel          | Link  | Logo | EPG id |
 |:---:|:----------------:|:-----:|:----:|:------:|
 | 1   | NDTV India       | [>](https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8) | <img height="20" src="https://i.imgur.com/QjJYohG.png" /> | NDTVIndia.in |
-| 2   | ABP News         | [>](https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master.m3u8) | <img height="20" src="https://i.imgur.com/DKHUFVQ.png" /> | [ABP News](https://abplive.com) |
-| 3   | ABP Ananda       | [>](https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/ABP_Ananda_logo.svg/500px-ABP_Ananda_logo.svg.png" /> | [ABP Ananda](https://bengali.abplive.com/) |
+| 2   | ABP News         | [>](https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master.m3u8) | <img height="20" src="https://i.imgur.com/DKHUFVQ.png" /> | ABPNews.in |
+| 3   | ABP Ananda       | [>](https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/ABP_Ananda_logo.svg/500px-ABP_Ananda_logo.svg.png" /> | ABPAnanda.in |
 | 4   | DD National Ⓨ   | [>](https://www.youtube.com/doordarshan/live) | <img height="20" src="https://i.imgur.com/MohlE5B.png" /> | DDNational.in |
 | 5   | DD News Ⓨ       | [>](https://www.youtube.com/c/ddnews/live) | <img height="20" src="https://i.imgur.com/znnVCEf.png" /> | DDNews.in |
 | 6   | DD India Ⓨ      | [>](https://www.youtube.com/DDIndia/live) | <img height="20" src="https://i.imgur.com/45uptR8.png" /> | DDIndia.in |
@@ -28,15 +28,15 @@ https://en.wikipedia.org/wiki/List_of_4K_channels_in_India
 | 19  | Asianet News Ⓨ  | [>](https://www.youtube.com/@asianetnews/live) | <img height="20" src="https://i.imgur.com/ofntbBS.png" /> | AsianetNews.com |
 | 20  | Asianet Suvarna News Ⓨ | [>](https://www.youtube.com/@AsianetSuvarnaNews/live) | <img height="20" src="https://i.imgur.com/zRWl97N.jpeg" /> | Kannada.AsianetNews.com |
 | 21  | Asianet News Telugu Ⓨ | [>](https://www.youtube.com/@AsianetNewsTelugu/live) | <img height="20" src="https://i.imgur.com/9wJvDMn.jpeg" /> | Telugu.AsianetNews.com |
-| 22  | News18 India Ⓨ | [>](https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8) | <img height="20" src="https://i.imgur.com/BR4BUAw.png" /> | News18.com |
+| 22  | News18 India | [>](https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8) | <img height="20" src="https://i.imgur.com/BR4BUAw.png" /> | News18.com |
 | 23  | CNN-News18 | [>](https://nw18live.cdn.jio.com/bpk-tv/CNN_News18_NW18_MOB/output01/index.m3u8) | <img height="20" src="https://i.imgur.com/K3M8MoK.png" /> | News18.com |
 | 24  | News18 UP Uttarakhand | [>](https://nw18live.cdn.jio.com/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/index.m3u8) | <img height="20" src="https://i.imgur.com/nKwoe8n.png" /> | News18.com |
 | 25  | News18 Kannada | [>](https://nw18live.cdn.jio.com/bpk-tv/News18_Kannada_NW18_MOB/output01/index.m3u8) | <img height="20" src="https://i.imgur.com/CQUGLoK.png" /> | News18.com |
 | 26  | News18 Telugu Ⓨ | [>](https://www.youtube.com/@News18Telugu/live) | <img height="20" src="https://i.imgur.com/NsieorM.jpeg" /> | News18.com |
 | 27  | News18 Marathi Ⓨ | [>](https://www.youtube.com/@News18Marathi/live) | <img height="20" src="https://i.imgur.com/orxCvCa.png" /> | News18.com |
 | 28  | News18 Lokmat | [>](https://nw18live.cdn.jio.com/bpk-tv/News18_Lokmat_NW18_MOB/output01/index.m3u8) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/8/82/News18Lokmatlogos.jpg" /> | News18.com |
-| 29  | ABP Majha | [>](https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/majha-livetv/master.m3u8) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/ABP_Majha_logo.svg/500px-ABP_Majha_logo.svg.png" /> | [ABP Majha](https://marathi.abplive.com) |
-| 30  | ABP Ganga | [>](https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/ABP_Ganga_logo.svg/500px-ABP_Ganga_logo.svg.png" /> | [ABP Ganga](https://www.abplive.com/tv/ganga) |
+| 29  | ABP Majha | [>](https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/majha-livetv/master.m3u8) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/ABP_Majha_logo.svg/500px-ABP_Majha_logo.svg.png" /> | ABPMajha.in |
+| 30  | ABP Ganga | [>](https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/ABP_Ganga_logo.svg/500px-ABP_Ganga_logo.svg.png" /> | ABPGanga.in |
 | 31  | News18 Kerala            | [>](https://nw18live.cdn.jio.com/bpk-tv/News18_Kerala_NW18_MOB/output01/index.m3u8) | <img height="20" src="https://dtil.tmsimg.com/assets/s143613_ld_h15_aa.png" /> | News18.com |
 | 32  | News18 Bihar Jharkhand   | [>](https://nw18live.cdn.jio.com/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/index.m3u8) | <img height="20" src="https://dtil.tmsimg.com/assets/s143608_ld_h9_aa.png" /> | News18.com |
 | 33  | News18 Rajasthan         | [>](https://nw18live.cdn.jio.com/bpk-tv/News18_Rajasthan_NW18_MOB/output01/index.m3u8) | <img height="20" src="https://dtil.tmsimg.com/assets/s143618_ld_h9_aa.png" /> | News18.com |
