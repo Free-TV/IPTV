@@ -5,17 +5,38 @@ on:
     branches: [ master ]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
+concurrency:
+  group: update-playlist
+  cancel-in-progress: false
+
 jobs:
   update-plalist:
     runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@v6
+        with:
+          ref: master
       - name: Update playlist
         run: |
-          git config user.name "PlaylistBot" || true
-          git config user.email "playlistbot@users.noreply.github.com" || true
-          python3 ./make_playlist.py
-          git add .
-          git diff --staged --quiet || git commit --quiet -m "Update Playlist (GitHub Actions)"
-          git diff --quiet HEAD @{u} || git push -f origin HEAD
+          git config user.name "PlaylistBot"
+          git config user.email "playlistbot@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            python3 ./make_playlist.py
+            git add -A playlist.m3u8 playlists/
+            if git diff --staged --quiet; then
+              exit 0
+            fi
+            git commit --quiet -m "Update Playlist (GitHub Actions)"
+            if git push origin HEAD:master; then
+              exit 0
+            fi
+            echo "Push rejected (master moved), retrying ($attempt/3)..."
+            git fetch --depth=1 origin master
+            git reset --hard FETCH_HEAD
+          done
+          echo "Failed to push updated playlists after 3 attempts" >&2
+          exit 1
