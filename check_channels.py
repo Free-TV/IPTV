@@ -99,8 +99,10 @@ ProbeSettings = namedtuple(
 )
 
 # `| 1 | Channel name | [>](url) | ...` (working) or `| 1 | Channel name | [x](url) | ...`
-# (flagged Invalid) is the row format used by every list
-ROW = re.compile(r"^\|[^|]*\|([^|]+)\|[^|]*\[([>x])\]\((https?://[^)\s]+)\)")
+# (flagged Invalid) is the row format used by every list. A URL may itself contain
+# parentheses (`.../channel(name)/index.m3u8`), so it runs up to the last `)` of its
+# column, the same way make_playlist.py reads it
+ROW = re.compile(r"^\|[^|]*\|([^|]+)\|[^|]*\[([>x])\]\((https?://[^|\s]+)\)")
 
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
