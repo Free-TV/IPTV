@@ -507,7 +507,10 @@ def parse_args():
         help="also write every channel's result as one JSON record per line to PATH, for "
              "building a history across runs (state, outcomes, timestamp, list, channel, url)",
     )
-    return parser.parse_args()
+    args = parser.parse_args()
+    if args.attempts < 1:
+        parser.error("--attempts must be at least 1")
+    return args
 
 
 def write_json_records(handle, names, results_by_list, checked_at, confirm_dead):
