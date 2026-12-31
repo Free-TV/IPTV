@@ -22,6 +22,7 @@
 | - | TV Alsace International | [>](https://tvs.kasumay.international/hls/radioalsaceintl.m3u8) | <img height="20" src="https://i.imgur.com/Xk7g2bW.png"/> | TVAlsaceInternational.fr |
 | - | Handicap TV | [>](https://srv.webtvmanager.fr:3697/stream/play.m3u8) | | HandicapTV.fr |
 | - | Air Connect TV | [>](https://tv.airconnectradio.com/live.m3u8)  | AirConnectTV.fr |
+| - | zén!th | [>](https://live.azenagroup.com/zenith/index.m3u8) | <img height="20" src="https://i.imgur.com/BzFGlsf.png"/> | Zenith.fr |
 
 
 <h2>DVB-S</h2>
