@@ -48,6 +48,8 @@ https://en.wikipedia.org/wiki/List_of_4K_channels_in_India
 | 39  | ZEE News Ⓨ | [>](https://www.youtube.com/@ZEENews/live) | <img height="20" src="https://i.imgur.com/lmgtjqw.jpeg" /> | zeenews.india.com |
 | 40  | News24 Ⓨ | [>](https://www.youtube.com/@News24thinkfirst/live) | <img height="20" src="https://i.imgur.com/N5BbEek.jpeg" /> | news24online.com |
 | 41  | Good News Today Ⓨ | [>](https://www.youtube.com/@GoodNewsTodayOfficial/live) | <img height="20" src="https://i.imgur.com/vbSR4cA.png" /> | gnttv.com |
+| 42  | ABP Asmita | [>](https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/asmita-livetv/master.m3u8) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/ABP_Asmita_logo.svg/500px-ABP_Asmita_logo.svg.png" /> | ABPAsmita.in |
+| 43  | ABP Sanjha | [>](https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/sanjha-livetv/master.m3u8) | <img height="20" src="https://jiotvimages.cdn.jio.com/dare_images/images/ABP_Sanjha.png" /> | ABPSanjha.in |
 
 <h2>Invalid</h2>
 
